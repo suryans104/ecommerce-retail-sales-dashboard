@@ -4,9 +4,8 @@ An interactive Power BI dashboard built to analyze e-commerce sales performance,
 
 ## Dashboard Preview & Report
 
-- **Dashboard PDF:** [View Dashboard PDF](ecommerce_retail_dashboard.pdf) *(replace with your exact uploaded PDF filename if different)*
+- **Dashboard PDF:** [View Dashboard PDF](ecommerce_retail_dashboard.pdf) 
 - **Power BI File:** `ecommerce_retail_dashboard.pbix`
-
 ## Repository Contents
 
 - `ecommerce_retail_dashboard.pbix` — Interactive Power BI dashboard with cross-filtering and custom formatting
